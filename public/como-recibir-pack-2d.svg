@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610" role="img" aria-labelledby="title desc">
+<title id="title">Cómo recibir tu Pack 2D Viral</title><desc id="desc">Cuatro pasos: elige tu plan, confirma tu compra, recibe tu acceso y descarga los videos Stickman.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101012"/><stop offset="1" stop-color="#09090b"/></linearGradient>
+ <linearGradient id="orange" x2="1" y2="1"><stop stop-color="#ff7048"/><stop offset="1" stop-color="#f44721"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="9" stdDeviation="12" flood-color="#000" flood-opacity=".32"/></filter>
+</defs>
+<rect width="1200" height="610" rx="28" fill="url(#bg)"/>
+<text x="600" y="78" text-anchor="middle" fill="#f6f6f7" font-family="Arial,sans-serif" font-size="44" font-weight="800">¿CÓMO RECIBES TU <tspan fill="#ff5931">PACK 2D VIRAL?</tspan></text>
+<text x="600" y="119" text-anchor="middle" fill="#a7a7ad" font-family="Arial,sans-serif" font-size="19">Sigue estos 4 sencillos pasos para comenzar</text>
+<!-- cards -->
+<g filter="url(#shadow)">
+ <rect x="42" y="158" width="544" height="190" rx="19" fill="#17171a" stroke="#ff5931" stroke-width="2"/>
+ <rect x="614" y="158" width="544" height="190" rx="19" fill="#17171a" stroke="#ff5931" stroke-width="2"/>
+ <rect x="42" y="372" width="544" height="190" rx="19" fill="#17171a" stroke="#ff5931" stroke-width="2"/>
+ <rect x="614" y="372" width="544" height="190" rx="19" fill="#17171a" stroke="#ff5931" stroke-width="2"/>
+</g>
+<!-- 1 cart -->
+<circle cx="91" cy="207" r="25" fill="url(#orange)"/><text x="91" y="216" text-anchor="middle" fill="#fff" font-family="Arial" font-size="25" font-weight="800">1</text>
+<g transform="translate(85 245)" fill="none" stroke="#f5f5f7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M0 0h20l15 65h75l17-47H29"/><circle cx="51" cy="84" r="8" fill="#ff5931" stroke="none"/><circle cx="99" cy="84" r="8" fill="#ff5931" stroke="none"/></g>
+<path d="M247 205v96" stroke="#44444a" stroke-width="2"/>
+<text x="278" y="235" fill="#fff" font-family="Arial" font-size="27" font-weight="800">Elige tu plan</text>
+<text x="278" y="273" fill="#c2c2c8" font-family="Arial" font-size="20">Selecciona el acceso</text><text x="278" y="301" fill="#c2c2c8" font-family="Arial" font-size="20">que prefieras.</text>
+<!-- 2 card payment -->
+<circle cx="663" cy="207" r="25" fill="url(#orange)"/><text x="663" y="216" text-anchor="middle" fill="#fff" font-family="Arial" font-size="25" font-weight="800">2</text>
+<g transform="translate(658 246)" fill="none" stroke="#f5f5f7" stroke-width="7" stroke-linejoin="round"><rect x="0" y="0" width="116" height="76" rx="11"/><path d="M2 23h112"/></g><path d="M741 294l15 15 28-33" fill="none" stroke="#ff5931" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M819 205v96" stroke="#44444a" stroke-width="2"/>
+<text x="850" y="235" fill="#fff" font-family="Arial" font-size="27" font-weight="800">Confirma tu compra</text>
+<text x="850" y="273" fill="#c2c2c8" font-family="Arial" font-size="20">Completa el pago de</text><text x="850" y="301" fill="#c2c2c8" font-family="Arial" font-size="20">forma segura.</text>
+<!-- 3 envelope whatsapp -->
+<circle cx="91" cy="421" r="25" fill="url(#orange)"/><text x="91" y="430" text-anchor="middle" fill="#fff" font-family="Arial" font-size="25" font-weight="800">3</text>
+<g transform="translate(83 462)" fill="none" stroke="#f5f5f7" stroke-width="7" stroke-linejoin="round"><rect x="0" y="0" width="115" height="75" rx="9"/><path d="M5 9l52 40 53-40"/></g>
+<circle cx="195" cy="527" r="26" fill="#25d366" stroke="#fff" stroke-width="4"/><path d="M183 516c-5 6 10 23 17 20l6-6-8-6-5 4c-4-2-7-5-8-9l4-5-6-7z" fill="#fff"/>
+<path d="M247 419v96" stroke="#44444a" stroke-width="2"/>
+<text x="278" y="449" fill="#fff" font-family="Arial" font-size="27" font-weight="800">Recibe tu acceso</text>
+<text x="278" y="487" fill="#c2c2c8" font-family="Arial" font-size="20">Recibirás los datos de acceso</text><text x="278" y="515" fill="#c2c2c8" font-family="Arial" font-size="20">después de confirmarse el pago.</text>
+<!-- 4 download/video -->
+<circle cx="663" cy="421" r="25" fill="url(#orange)"/><text x="663" y="430" text-anchor="middle" fill="#fff" font-family="Arial" font-size="25" font-weight="800">4</text>
+<g transform="translate(675 460)" fill="none" stroke="#f5f5f7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M42 0v55m-21-21 21 21 21-21M5 65v15h74V65"/></g>
+<rect x="752" y="484" width="61" height="49" rx="9" fill="none" stroke="#ff5931" stroke-width="6"/><path d="M776 495l22 13-22 13z" fill="#ff5931"/>
+<path d="M819 419v96" stroke="#44444a" stroke-width="2"/>
+<text x="850" y="449" fill="#fff" font-family="Arial" font-size="27" font-weight="800">Descarga y comienza</text>
+<text x="850" y="487" fill="#c2c2c8" font-family="Arial" font-size="20">Accede a los videos Stickman</text><text x="850" y="515" fill="#c2c2c8" font-family="Arial" font-size="20">y prepara tus publicaciones.</text>
+</svg>
