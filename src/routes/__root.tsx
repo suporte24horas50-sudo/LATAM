@@ -13,6 +13,7 @@ import { useEffect, type ReactNode } from "react";
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { META_PIXEL_ID, META_PIXEL_SCRIPT } from "../lib/tracking/pixel";
+import { CLARITY_SCRIPT, UTMIFY_SCRIPT } from "../lib/tracking/scripts";
 
 function NotFoundComponent() {
   return (
@@ -102,7 +103,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         href: "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Figtree:wght@400..800&display=swap",
       },
     ],
-    scripts: [{ children: META_PIXEL_SCRIPT }],
+    scripts: [
+      { children: META_PIXEL_SCRIPT },
+      { children: UTMIFY_SCRIPT },
+      { children: CLARITY_SCRIPT },
+    ],
   }),
   shellComponent: RootShell,
   component: RootComponent,
