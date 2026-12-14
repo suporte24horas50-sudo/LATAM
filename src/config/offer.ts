@@ -1,8 +1,6 @@
 /**
  * Configuración central de la oferta LATAM.
- * Los checkouts, precios y moneda aún NO están definidos: deja cadenas vacías / null
- * hasta recibir los datos reales. Con URL vacía el botón queda desactivado y no se
- * dispara InitiateCheckout.
+ * Los importes se muestran como fueron informados; la moneda no fue especificada.
  */
 export type PlanId = "essencial" | "completo";
 
@@ -11,20 +9,17 @@ export interface PlanConfig {
   name: string;
   summary: string;
   features: string[];
-  /** URL de checkout LATAM. Vacía = pago desactivado. */
   checkoutUrl: string;
-  /** Texto de precio visible, p. ej. "9,90". Vacío = "Precio por definir". */
   priceLabel: string;
-  /** Importe numérico para el Pixel. null = no se envía value. */
+  /** Importe numérico para Pixel; currency permanece vacía hasta definir la moneda. */
   value: number | null;
 }
 
 export const OFFER = {
   brand: "Pack 2D Viral — +5.000 vídeos Stickman",
   guaranteeDays: 7,
-  /** Código de moneda ISO (p. ej. "USD"). Vacío = no se envía currency. */
+  /** Definir solo cuando se confirme la moneda del checkout LATAM. */
   currency: "",
-  /** Símbolo visible junto al precio (p. ej. "US$"). */
   currencySymbol: "",
   pricePending: "Precio por definir",
   upsellTimerSeconds: 13 * 60,
@@ -41,9 +36,9 @@ export const OFFER = {
         "Acceso digital",
         "Pago único",
       ],
-      checkoutUrl: "",
-      priceLabel: "",
-      value: null,
+      checkoutUrl: "https://pay.cakto.com.br/cihoksn",
+      priceLabel: "14,70",
+      value: 14.7,
     },
     completo: {
       id: "completo",
@@ -58,18 +53,18 @@ export const OFFER = {
         "Orientaciones para planificar nuevos contenidos",
         "Pago único",
       ],
-      checkoutUrl: "",
-      priceLabel: "",
-      value: null,
+      checkoutUrl: "https://pay.cakto.com.br/kgmtypx_1465050",
+      priceLabel: "27,70",
+      value: 27.7,
     },
   } satisfies Record<PlanId, PlanConfig>,
-  /** Oferta de upgrade del popup del plan básico. */
+  /** Oferta de upgrade mostrada al elegir el plan básico. */
   upsell: {
-    checkoutUrl: "",
-    priceLabel: "",
-    originalPriceLabel: "",
-    extraLabel: "",
-    value: null as number | null,
+    checkoutUrl: "https://pay.cakto.com.br/rnv7api",
+    priceLabel: "19,90",
+    originalPriceLabel: "27,70",
+    extraLabel: "19,90",
+    value: 19.9 as number | null,
   },
 };
 
