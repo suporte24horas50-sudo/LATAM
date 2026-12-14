@@ -628,6 +628,20 @@ export function Pack2DViralLanding() {
         </div>
       </Section>
 
+      <Section id="como-recibir" muted className="pack2d-delivery">
+        <div className="mx-auto max-w-5xl">
+          <img
+            src="/como-recibir-pack-2d.svg"
+            alt="Cómo recibir tu Pack 2D Viral: elige tu plan, confirma tu compra, recibe tu acceso y descarga los videos Stickman."
+            className="h-auto w-full rounded-2xl border border-border/70 shadow-2xl"
+            loading="lazy"
+            decoding="async"
+            width={1200}
+            height={610}
+          />
+        </div>
+      </Section>
+
       <Section id="planos" className="pack2d-pricing">
         <SectionTitle
           eyebrow="ELIGE TU PLAN"
